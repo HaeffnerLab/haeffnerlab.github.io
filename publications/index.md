@@ -10,6 +10,11 @@ Jump to:
 [Masters Theses](#masters-theses)
 
 ## Journal Papers
+
+**"Decoupled numerical modeling of cloud-to-crystal Doppler cooling in Paul traps"**<br>
+Zhenkai Fu, Kento Taniguchi, Jiarui Liu, Jost Reelsen, Hartmut Haeffner<br>
+[arXiv:2612.22857](https://arxiv.org/abs/2612.22857).
+
 **"Angular momentum transfer from an optical vortex to an atomic rotor"**<br>
 Yu-Lung Tang, Ryan Tollefsen, Neha Yadav, Michael W. Zuerch, and Hartmut Häffner<br>
 [Science 394, 890 (2026)](https://www.science.org/eprint/XYJGFRJPFCZJWCV7VYDQ/full?activationRedirect=/doi/full/10.1126/science.aeh0182).
