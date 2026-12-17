@@ -17,7 +17,9 @@ Zhenkai Fu, Kento Taniguchi, Jiarui Liu, Jost Reelsen, Hartmut Haeffner<br>
 
 **"Angular momentum transfer from an optical vortex to an atomic rotor"**<br>
 Yu-Lung Tang, Ryan Tollefsen, Neha Yadav, Michael W. Zuerch, and Hartmut Häffner<br>
-[Science 394, 890 (2026)](https://www.science.org/eprint/XYJGFRJPFCZJWCV7VYDQ/full?activationRedirect=/doi/full/10.1126/science.aeh0182)
+[Science 394, 890 (2026)](https://www.science.org/eprint/XYJGFRJPFCZJWCV7VYDQ/full?activationRedirect=/doi/full/10.1126/science.aeh0182)<br>
+See also UC Berkeley News by Robert Sanders:  
+"Scientists clear up the twisted history of corkscrew light", [UC Berkeley News, Dec. 15, 2026](https://news.berkeley.edu/2026/12/15/scientists-clear-up-the-twisted-history-of-corkscrew-light/)
 
 **"QCCDCert: Formally Verified Compilation for QCCD Co-Design"**<br>
 John Zhuoyang Ye, Jens Palsberg, Ke Sun, Hartmut Haeffner<br>
