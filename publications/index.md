@@ -10,6 +10,9 @@ Jump to:
 [Masters Theses](#masters-theses)
 
 ## Journal Papers
+**"End-to-end inverse design of 3D printed micro ion traps for quantum computing"**<br>
+Nathaniel Morrison, Kento Taniguchi, Abhinav Parakh, Xujia He, Nathaniel Q. Burdick, Xiaoxing Xia, Hartmut Häffner, Eric Y. Ma<br>
+[arXiv:2612.38476](https://arxiv.org/abs/2612.38476)
 
 **"Decoupled numerical modeling of cloud-to-crystal Doppler cooling in Paul traps"**<br>
 Zhenkai Fu, Kento Taniguchi, Jiarui Liu, Jost Reelsen, Hartmut Haeffner<br>
